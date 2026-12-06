@@ -1,4 +1,4 @@
-# mironsox.xyz
+# mironshox007.space
 
 Static eMaktab homepage prepared for GitHub Pages.
 
